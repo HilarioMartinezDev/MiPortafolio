@@ -1,294 +1,257 @@
-
 <!DOCTYPE html>
 <html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <title>Hilario Martinez | Portafolio</title>
-
     <meta name="description" content="Portafolio profesional de Hilario Martinez, Ingeniero de Sistemas.">
-
     <link rel="stylesheet" href="style.css">
+    <style>
+        .whatsapp {
+            position: fixed;
+            right: 20px;
+            bottom: 20px;
+            z-index: 1000;
+            padding: 12px 20px;
+            border-radius: 30px;
+            background: #25d366;
+            color: #000;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        .contact-content {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 20px;
+        }
+    </style>
 </head>
 <body>
 
     <!-- ENCABEZADO -->
     <header class="header">
         <nav class="navbar container">
+            <a href="#inicio" class="logo">Hilario<span>.</span></a>
 
-            <a href="#inicio" class="logo">
-                Hilario<span>.</span>
-            </a>
-
-            <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menú">
-                ☰
-            </button>
+            <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menú">☰</button>
 
             <ul class="nav-menu" id="nav-menu">
                 <li><a href="#inicio">Inicio</a></li>
                 <li><a href="#sobre-mi">Sobre mí</a></li>
+                <li><a href="#formacion">Formación</a></li>
                 <li><a href="#habilidades">Habilidades</a></li>
                 <li><a href="#proyectos">Proyectos</a></li>
                 <li><a href="#contacto">Contacto</a></li>
             </ul>
-
         </nav>
     </header>
 
-    <!-- INICIO -->
     <main>
 
+        <!-- INICIO -->
         <section class="hero container" id="inicio">
-
             <div class="hero-content">
-
                 <p class="greeting">Hola, soy</p>
-
                 <h1>Hilario Martinez Ahumada</h1>
-
                 <h2>Ingeniero de Sistemas</h2>
-
                 <p class="hero-description">
-                    Tecnólogo en Desarrollo de Sistemas de Información y Software,
-                    apasionado por la tecnología, el desarrollo web y la solución
-                    de problemas mediante herramientas digitales.
+                    Desarrollador junior enfocado en el desarrollo de software y sistemas de información.
+                    Creo soluciones digitales con proyectos web y sigo aprendiendo nuevas tecnologias. 
                 </p>
-
                 <div class="hero-buttons">
-                    <a href="#proyectos" class="btn btn-primary">
-                        Ver mis proyectos
-                    </a>
-
-                    <a href="#contacto" class="btn btn-secondary">
-                        Contactarme
-                    </a>
+                    <a href="#proyectos" class="btn btn-primary">Ver mis proyectos</a>
+                    <a href="#contacto" class="btn btn-secondary">Contactarme</a>
                 </div>
-
             </div>
 
             <div class="hero-image">
-
-                <img
-                    src="img/perfil.jpg.jpeg"
-                    alt="Fotografía de Hilario Martinez Ahumada"
-                >
-
+                <img src="img/perfil.jpg.jpeg" alt="Fotografía de Hilario Martinez Ahumada">
             </div>
-
         </section>
 
         <!-- SOBRE MÍ -->
         <section class="section container" id="sobre-mi">
-
             <div class="section-heading">
                 <p class="section-subtitle">Conóceme</p>
                 <h2>Sobre mí</h2>
             </div>
-
             <div class="about-content">
-
                 <p>
-                    Soy Ingeniero de Sistemas y Tecnólogo en Desarrollo de
-                    Sistemas de Información y Software, ubicado en Cartagena,
-                    Colombia.
+                    Soy Ingeniero de Sistemas y Tecnólogo en Desarrollo de Sistemas
+                    de Información y Software, de Cartagena, Colombia. Actualmente
+                    curso una Especialización en Gerencia de Proyectos.
                 </p>
-
                 <p>
-                    Tengo interés en el desarrollo de software, el soporte
-                    tecnológico, las bases de datos y la creación de soluciones
-                    digitales. Me gusta aprender nuevas tecnologías y fortalecer
-                    mis conocimientos mediante proyectos prácticos.
+                    Me interesa el desarrollo web, móvil y backend, y fortalezco
+                    mis conocimientos con proyectos prácticos.
                 </p>
-
                 <p>
-                    Mi objetivo es continuar creciendo profesionalmente,
-                    aportar mis conocimientos y participar en proyectos
-                    tecnológicos que generen soluciones útiles.
+                    Busco mi oportunidad como desarrollador junior para aportar,
+                    aprender y crecer en un equipo de tecnología.
                 </p>
-
             </div>
+        </section>
 
+        <!-- FORMACIÓN -->
+        <section class="section container" id="formacion">
+            <div class="section-heading">
+                <p class="section-subtitle">Mis estudios</p>
+                <h2>Formación académica</h2>
+            </div>
+            <div class="about-content">
+                <p><strong>Especialización en Gerencia de Proyectos</strong> (en curso, falta un semestre)</p>
+                <p><strong>Ingeniería de Sistemas</strong> (graduado en diciembre de 2026)</p>
+                <p><strong>Tecnólogo en Desarrollo de Sistemas de Información y Software</strong></p>
+            </div>
         </section>
 
         <!-- HABILIDADES -->
         <section class="section section-dark" id="habilidades">
-
             <div class="container">
-
                 <div class="section-heading">
                     <p class="section-subtitle">Lo que conozco</p>
                     <h2>Mis habilidades</h2>
                 </div>
-
                 <div class="skills-grid">
-
                     <article class="skill-card">
                         <h3>Desarrollo web</h3>
                         <p>HTML, CSS y JavaScript.</p>
                     </article>
-
                     <article class="skill-card">
                         <h3>Frameworks</h3>
                         <p>Angular y React.</p>
                     </article>
-
                     <article class="skill-card">
                         <h3>Programación</h3>
                         <p>PHP y desarrollo de aplicaciones.</p>
                     </article>
-
                     <article class="skill-card">
                         <h3>Bases de datos</h3>
                         <p>MySQL y SQL.</p>
                     </article>
-
                     <article class="skill-card">
                         <h3>Soporte técnico</h3>
                         <p>Mantenimiento y asistencia tecnológica.</p>
                     </article>
-
                     <article class="skill-card">
                         <h3>Aprendizaje continuo</h3>
                         <p>Interés por nuevas herramientas y tecnologías.</p>
                     </article>
-
                 </div>
-
             </div>
-
         </section>
+        <!-- CERTIFICACIONES -->
+<section class="section container" id="certificaciones">
+    <div class="section-heading">
+        <p class="section-subtitle">Mi aprendizaje</p>
+        <h2>Certificaciones</h2>
+    </div>
+    <div class="about-content">
+        <p><strong>Flutter</strong> – Cursa (septiembre de 2026)</p>
+        <p>
+            <strong>AWS Academy Cloud Foundations</strong> – 20 horas (septiembre de 2025)
+            <a href="https://www.credly.com/go/rAafvII3" target="_blank" rel="noopener noreferrer">Ver insignia</a>
+        </p>
+        <p>
+            <strong>AWS Academy Cloud Operations (Training Badge)</strong> – 40 horas (octubre de 2025)
+            <a href="https://www.credly.com/go/SSo4Bpmi" target="_blank" rel="noopener noreferrer">Ver insignia</a>
+        </p>
+        <p>
+            <strong>AWS Academy Data Center Technician (Training Badge)</strong> – 36 horas (noviembre de 2025)
+            <a href="https://www.credly.com/go/L6m4wPAB" target="_blank" rel="noopener noreferrer">Ver insignia</a>
+        </p>
+    </div>
+</section>
 
         <!-- PROYECTOS -->
         <section class="section container" id="proyectos">
-
             <div class="section-heading">
                 <p class="section-subtitle">Mi trabajo</p>
                 <h2>Mis proyectos</h2>
             </div>
-
             <div class="projects-grid">
-
                 <article class="project-card">
-
                     <div class="project-number">01</div>
-
                     <h3>EDUBOT</h3>
-
                     <p>
-                        Propuesta de aplicación universitaria diseñada para
-                        facilitar el acceso a información académica mediante
-                        preguntas frecuentes, búsqueda inteligente, favoritos
-                        y anuncios institucionales.
+                        Propuesta de aplicación universitaria diseñada para facilitar
+                        el acceso a información académica mediante preguntas
+                        frecuentes, búsqueda inteligente, favoritos y anuncios
+                        institucionales.
                     </p>
-
                     <div class="project-tags">
                         <span>Aplicación web</span>
                         <span>Educación</span>
                         <span>Tecnología</span>
                     </div>
-
                 </article>
 
                 <article class="project-card">
-
                     <div class="project-number">02</div>
-
                     <h3>SmartShop</h3>
-
                     <p>
-                        Proyecto de tienda virtual orientado a la presentación
-                        y comercialización de productos tecnológicos mediante
-                        una plataforma de comercio electrónico.
+                        Proyecto de tienda virtual orientado a la presentación y
+                        comercialización de productos tecnológicos mediante una
+                        plataforma de comercio electrónico.
                     </p>
-
                     <div class="project-tags">
                         <span>WooCommerce</span>
                         <span>Comercio electrónico</span>
                         <span>Web</span>
                     </div>
-
                 </article>
 
                 <article class="project-card">
-
                     <div class="project-number">03</div>
-
                     <h3>VisionTour AR</h3>
-
                     <p>
-                        Propuesta tecnológica enfocada en el turismo,
-                        utilizando experiencias de realidad aumentada y
-                        herramientas digitales para presentar atractivos
-                        turísticos.
+                        Propuesta tecnológica enfocada en el turismo, utilizando
+                        experiencias de realidad aumentada y herramientas digitales
+                        para presentar atractivos turísticos.
                     </p>
-
                     <div class="project-tags">
                         <span>Realidad aumentada</span>
                         <span>Turismo</span>
                         <span>Innovación</span>
                     </div>
-
                 </article>
-
             </div>
-
         </section>
 
         <!-- CONTACTO -->
         <section class="section section-dark" id="contacto">
-
             <div class="container">
-
                 <div class="section-heading">
                     <p class="section-subtitle">Hablemos</p>
                     <h2>Contacto</h2>
                 </div>
-
-                <div class="contact-content">
-
-                    <p>
-                        ¿Tienes una oportunidad laboral, una propuesta o un
-                        proyecto tecnológico? Puedes comunicarte conmigo.
-                    </p>
-
-                    <div class="contact-links">
-
-                        <a href="mailto:hilariomartinez2003@gmail.com">
-                            Correo electrónico
-                        </a>
-
-                        <a href="https://github.com/HilarioMartinezDev"
-                           target="_blank"
-                           rel="noopener noreferrer">
-                            GitHub
-                        </a>
-
-                    </div>
-
-                    <p class="location">
-                        Cartagena, Colombia
-                    </p>
-
-                </div>
-
-            </div>
-
+            <div class="contact-content">
+    <p>
+        ¿Tienes una oportunidad laboral, una propuesta o un proyecto
+        tecnológico? Puedes comunicarte conmigo.
+    </p>
+    <div class="contact-links">
+        <a href="https://mail.google.com/mail/u/0/?fs=1&tf=cm&to=hilariomartinez2003@gmail.com&su=Oportunidad%20laboral" target="_blank" rel="noopener noreferrer">Correo electrónico</a>
+        <a href="https://github.com/HilarioMartinezDev" target="_blank" rel="noopener noreferrer">GitHub</a>
+    </div>
+    <p class="location">Cartagena, Colombia</p>
+</div>
+</div>
         </section>
 
     </main>
 
     <!-- PIE DE PÁGINA -->
     <footer class="footer">
-
         <div class="container">
-            <p>
-                © <span id="year"></span> Hilario Martinez Ahumada.
-                Todos los derechos reservados.
-            </p>
+            <p>© <span id="year"></span> Hilario Martinez Ahumada. Todos los derechos reservados.</p>
         </div>
-
     </footer>
+
+    <!-- WHATSAPP: mi número -->
+    <a href="https://wa.me/573167987496" class="whatsapp" target="_blank" rel="noopener noreferrer">WhatsApp</a>
 
     <script src="script.js"></script>
 
