@@ -5,6 +5,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Hilario Martinez | Portafolio</title>
     <meta name="description" content="Portafolio profesional de Hilario Martinez, Ingeniero de Sistemas.">
+    <meta property="og:title" content="Hilario Martinez | Portafolio">
+    <meta property="og:description" content="Portafolio web y demos interactivas, incluyendo ShoppingTecno.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://HilarioMartinezDev.github.io/shoppingtecno/">
     <link rel="stylesheet" href="style.css">
     <style>
         .whatsapp {
@@ -51,6 +55,13 @@
             background: #25d366;
             color: #000;
             border-color: #25d366;
+        }
+        .featured-demo {
+            border: 1px solid rgba(37, 211, 102, 0.45);
+            border-radius: 12px;
+            padding: 20px;
+            margin-bottom: 24px;
+            background: rgba(37, 211, 102, 0.06);
         }
         .project-meta {
             display: flex;
@@ -257,6 +268,21 @@
                 <button type="button" data-filter="JavaScript">JavaScript</button>
                 <button type="button" data-filter="HTML">HTML</button>
             </div>
+
+            <article class="featured-demo" aria-label="Proyecto destacado">
+                <div class="project-meta">
+                    <h3>ShoppingTecno</h3>
+                    <span class="project-lang">HTML / CSS / JS</span>
+                </div>
+                <p>
+                    Tienda online estática estilo retail con 12 productos, filtros por categoría,
+                    ordenamiento, vista rápida y carrito persistente en localStorage.
+                </p>
+                <div class="project-actions">
+                    <a href="https://HilarioMartinezDev.github.io/shoppingtecno/" class="btn-demo" target="_blank" rel="noopener noreferrer">Ver demo</a>
+                    <a href="https://github.com/HilarioMartinezDev/shoppingtecno" class="btn-repo" target="_blank" rel="noopener noreferrer">Repositorio</a>
+                </div>
+            </article>
 
             <div id="grid-proyectos" class="projects-grid">
                 <p>Cargando proyectos desde GitHub...</p>
