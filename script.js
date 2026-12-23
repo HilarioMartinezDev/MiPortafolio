@@ -1,31 +1,50 @@
 const GITHUB_USER = "HilarioMartinezDev";
-const CACHE_KEY = `gh_repos_${GITHUB_USER}_portfolio_v2`;
+const CACHE_KEY = `gh_repos_${GITHUB_USER}_portfolio_v3`;
 const CACHE_TTL_MS = 1000 * 60 * 15;
 
 // Agrega aquí nombres exactos de repos que no quieras mostrar en la vitrina
 const HIDDEN_REPOS = [];
+
+// Repos que NO deben mostrar "Abrir demo" (solo "Ver código")
+const NO_DEMO_REPOS = new Set([
+    "sistema-contable-hielo",
+    "python-api-tickets-soporte"
+]);
 
 // Configura títulos, descripciones y URLs públicas para mostrar "Abrir demo"
 const PROJECT_OVERRIDES = {
     "MiPortafolio": {
         featured: true,
         title: "MiPortafolio",
-        demoUrl: "https://hilariomartinezdev.github.io/MiPortafolio/#inicio",
+        demoUrl: "https://HilarioMartinezDev.github.io/MiPortafolio/#inicio",
         summary: "Portafolio web estático publicado en GitHub Pages con carga dinámica de repositorios."
     },
     "sistema-contable-hielo": {
         featured: true,
         title: "Sistema Contable Hielo",
-        demoUrl: "https://TU-SISTEMA-HIELO.onrender.com", // o /docs si no tiene pantalla en /
+        demoUrl: "",
         summary: "Sistema contable con FastAPI, Uvicorn y SQLite."
     },
     "python-api-tickets-soporte": {
         featured: true,
         title: "API REST de Tickets de Soporte",
-        demoUrl: "https://TU-API-TICKETS.onrender.com/docs",
+        demoUrl: "",
         summary: "API REST de tickets de soporte técnico con FastAPI y SQLite."
+    },
+    "tienda-electronica": {
+        featured: true,
+        title: "Tienda Electrónica",
+        demoUrl: "", // Pon aquí tu URL de GitHub Pages cuando la publiques
+        summary: "Tienda estática de productos electrónicos con filtros, búsqueda y carrito en localStorage."
     }
 };
+
+function normalizeUrl(url) {
+    if (typeof url !== "string") return "";
+    const clean = url.trim();
+    if (!clean || clean.includes("TU-")) return "";
+    return clean;
+}
 
 function renderProjects(repos, filter = "all") {
     const grid = document.getElementById("grid-proyectos");
@@ -42,11 +61,16 @@ function renderProjects(repos, filter = "all") {
     }
 
     grid.innerHTML = filtered.map((repo, index) => {
+        const repoKey = repo.name.toLowerCase();
         const ov = PROJECT_OVERRIDES[repo.name] || {};
         const num = String(index + 1).padStart(2, "0");
         const title = ov.title || repo.name.replace(/[-_]/g, " ");
         const desc = ov.summary || repo.description || "Repositorio público en GitHub.";
-        const demoUrl = ov.demoUrl || repo.homepage || "";
+
+        const allowDemo = !NO_DEMO_REPOS.has(repoKey);
+        const overrideUrl = normalizeUrl(ov.demoUrl);
+        const homepageUrl = normalizeUrl(repo.homepage);
+        const demoUrl = allowDemo ? (overrideUrl || homepageUrl) : "";
 
         const actionButton = demoUrl
             ? `<a href="${demoUrl}" target="_blank" rel="noopener noreferrer" class="btn-demo">Abrir demo</a>`
