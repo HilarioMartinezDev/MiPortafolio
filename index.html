@@ -27,11 +27,67 @@
             gap: 20px;
         }
         .about-content a {
-    color: #25d366;
-    text-decoration: underline;
-    margin-left: 8px;
-    font-weight: bold;
-}
+            color: #25d366;
+            text-decoration: underline;
+            margin-left: 8px;
+            font-weight: bold;
+        }
+        .proyectos-toolbar {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 24px;
+        }
+        .proyectos-toolbar button {
+            padding: 8px 14px;
+            border-radius: 8px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            background: transparent;
+            color: inherit;
+            cursor: pointer;
+            font-weight: 600;
+        }
+        .proyectos-toolbar button.activo {
+            background: #25d366;
+            color: #000;
+            border-color: #25d366;
+        }
+        .project-meta {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 10px;
+        }
+        .project-lang {
+            font-size: 0.85rem;
+            padding: 3px 10px;
+            border-radius: 999px;
+            background: rgba(37, 211, 102, 0.16);
+            color: #25d366;
+            font-weight: 600;
+        }
+        .project-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 16px;
+        }
+        .project-actions a {
+            padding: 8px 14px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.9rem;
+        }
+        .btn-demo {
+            background: #25d366;
+            color: #000;
+        }
+        .btn-repo {
+            border: 1px solid currentColor;
+            color: inherit;
+        }
     </style>
 </head>
 <body>
@@ -65,7 +121,7 @@
                 <h2>Ingeniero de Sistemas</h2>
                 <p class="hero-description">
                     Desarrollador junior enfocado en el desarrollo de software y sistemas de información.
-                    Creo soluciones digitales con proyectos web y sigo aprendiendo nuevas tecnologias. 
+                    Creo soluciones digitales con proyectos web y sigo aprendiendo nuevas tecnologias.
                 </p>
                 <div class="hero-buttons">
                     <a href="#proyectos" class="btn btn-primary">Ver mis proyectos</a>
@@ -156,35 +212,37 @@
                     </article>
                     <article class="skill-card">
                         <h3>Herramientas</h3>
-                    <p>Git, GitHub y Visual Studio Code.</p>
+                        <p>Git, GitHub y Visual Studio Code.</p>
                     </article>
                 </div>
             </div>
         </section>
+
         <!-- CERTIFICACIONES -->
-<section class="section container" id="certificaciones">
-    <div class="section-heading">
-        <p class="section-subtitle">Mi aprendizaje</p>
-        <h2>Certificaciones</h2>
-    </div>
-    <div class="about-content">
-        <p>
-            <strong>Flutter</strong> – Cursa (septiembre de 2026) – Código: e9e38c06c7e1b198ab89388d7fc383a6
-            <a href="img/Certificado_Flutter.png.pdf" target="_blank" rel="noopener noreferrer">Ver certificado</a>
-        </p>
-            <strong>AWS Academy Cloud Foundations</strong> – 20 horas (septiembre de 2025)
-            <a href="https://www.credly.com/go/rAafvII3" target="_blank" rel="noopener noreferrer">Ver insignia</a>
-        </p>
-        <p>
-            <strong>AWS Academy Cloud Operations (Training Badge)</strong> – 40 horas (octubre de 2025)
-            <a href="https://www.credly.com/go/SSo4Bpmi" target="_blank" rel="noopener noreferrer">Ver insignia</a>
-        </p>
-        <p>
-            <strong>AWS Academy Data Center Technician (Training Badge)</strong> – 36 horas (noviembre de 2025)
-            <a href="https://www.credly.com/go/L6m4wPAB" target="_blank" rel="noopener noreferrer">Ver insignia</a>
-        </p>
-    </div>
-</section>
+        <section class="section container" id="certificaciones">
+            <div class="section-heading">
+                <p class="section-subtitle">Mi aprendizaje</p>
+                <h2>Certificaciones</h2>
+            </div>
+            <div class="about-content">
+                <p>
+                    <strong>Flutter</strong> – Cursa (septiembre de 2026) – Código: e9e38c06c7e1b198ab89388d7fc383a6
+                    <a href="img/Certificado_Flutter.png.pdf" target="_blank" rel="noopener noreferrer">Ver certificado</a>
+                </p>
+                <p>
+                    <strong>AWS Academy Cloud Foundations</strong> – 20 horas (septiembre de 2025)
+                    <a href="https://www.credly.com/go/rAafvII3" target="_blank" rel="noopener noreferrer">Ver insignia</a>
+                </p>
+                <p>
+                    <strong>AWS Academy Cloud Operations (Training Badge)</strong> – 40 horas (octubre de 2025)
+                    <a href="https://www.credly.com/go/SSo4Bpmi" target="_blank" rel="noopener noreferrer">Ver insignia</a>
+                </p>
+                <p>
+                    <strong>AWS Academy Data Center Technician (Training Badge)</strong> – 36 horas (noviembre de 2025)
+                    <a href="https://www.credly.com/go/L6m4wPAB" target="_blank" rel="noopener noreferrer">Ver insignia</a>
+                </p>
+            </div>
+        </section>
 
         <!-- PROYECTOS -->
         <section class="section container" id="proyectos">
@@ -192,52 +250,16 @@
                 <p class="section-subtitle">Mi trabajo</p>
                 <h2>Mis proyectos</h2>
             </div>
-            <div class="projects-grid">
-                <article class="project-card">
-                    <div class="project-number">01</div>
-                    <h3>EDUBOT</h3>
-                    <p>
-                        Propuesta de aplicación universitaria diseñada para facilitar
-                        el acceso a información académica mediante preguntas
-                        frecuentes, búsqueda inteligente, favoritos y anuncios
-                        institucionales.
-                    </p>
-                    <div class="project-tags">
-                        <span>Aplicación web</span>
-                        <span>Educación</span>
-                        <span>Tecnología</span>
-                    </div>
-                </article>
 
-                <article class="project-card">
-                    <div class="project-number">02</div>
-                    <h3>SmartShop</h3>
-                    <p>
-                        Proyecto de tienda virtual orientado a la presentación y
-                        comercialización de productos tecnológicos mediante una
-                        plataforma de comercio electrónico.
-                    </p>
-                    <div class="project-tags">
-                        <span>WooCommerce</span>
-                        <span>Comercio electrónico</span>
-                        <span>Web</span>
-                    </div>
-                </article>
+            <div class="proyectos-toolbar" role="group" aria-label="Filtrar proyectos por lenguaje">
+                <button type="button" data-filter="all" class="activo">Todos</button>
+                <button type="button" data-filter="Python">Python</button>
+                <button type="button" data-filter="JavaScript">JavaScript</button>
+                <button type="button" data-filter="HTML">HTML</button>
+            </div>
 
-                <article class="project-card">
-                    <div class="project-number">03</div>
-                    <h3>VisionTour AR</h3>
-                    <p>
-                        Propuesta tecnológica enfocada en el turismo, utilizando
-                        experiencias de realidad aumentada y herramientas digitales
-                        para presentar atractivos turísticos.
-                    </p>
-                    <div class="project-tags">
-                        <span>Realidad aumentada</span>
-                        <span>Turismo</span>
-                        <span>Innovación</span>
-                    </div>
-                </article>
+            <div id="grid-proyectos" class="projects-grid">
+                <p>Cargando proyectos desde GitHub...</p>
             </div>
         </section>
 
@@ -248,18 +270,18 @@
                     <p class="section-subtitle">Hablemos</p>
                     <h2>Contacto</h2>
                 </div>
-            <div class="contact-content">
-    <p>
-        ¿Tienes una oportunidad laboral, una propuesta o un proyecto
-        tecnológico? Puedes comunicarte conmigo.
-    </p>
-    <div class="contact-links">
-        <a href="https://mail.google.com/mail/u/0/?fs=1&tf=cm&to=hilariomartinez2003@gmail.com&su=Oportunidad%20laboral" target="_blank" rel="noopener noreferrer">Correo electrónico</a>
-        <a href="https://github.com/HilarioMartinezDev" target="_blank" rel="noopener noreferrer">GitHub</a>
-    </div>
-    <p class="location">Cartagena, Colombia</p>
-</div>
-</div>
+                <div class="contact-content">
+                    <p>
+                        ¿Tienes una oportunidad laboral, una propuesta o un proyecto
+                        tecnológico? Puedes comunicarte conmigo.
+                    </p>
+                    <div class="contact-links">
+                        <a href="https://mail.google.com/mail/u/0/?fs=1&tf=cm&to=hilariomartinez2003@gmail.com&su=Oportunidad%20laboral" target="_blank" rel="noopener noreferrer">Correo electrónico</a>
+                        <a href="https://github.com/HilarioMartinezDev" target="_blank" rel="noopener noreferrer">GitHub</a>
+                    </div>
+                    <p class="location">Cartagena, Colombia</p>
+                </div>
+            </div>
         </section>
 
     </main>
@@ -275,6 +297,7 @@
     <a href="https://wa.me/573167987496" class="whatsapp" target="_blank" rel="noopener noreferrer">WhatsApp</a>
 
     <script src="script.js"></script>
+    <script src="js/proyectos.js"></script>
 
 </body>
 </html>
